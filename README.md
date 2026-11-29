@@ -1,3 +1,9 @@
+> ## ☁️ **CloudedStore** — also in this repo
+> A self-hosted personal cloud + instant public-link sharing service for PC,
+> Termux, and Android. Zero-friction install, drag-and-drop uploads, `/s/{token}`
+> public links, optional Cloudflare Tunnel, and an auto-built Android APK.
+> **→ [cloudedstore/README.md](cloudedstore/README.md)**
+
 # ✂ ClipForge
 
 ![ClipForge](public/og.png)

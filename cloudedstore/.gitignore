@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Android build output
+*.apk
+*.aab
+*.ap_
+*.dex
+cloudedstore/android-app/.gradle/
+cloudedstore/android-app/build/
+cloudedstore/android-app/app/build/
+cloudedstore/android-app/local.properties
+cloudedstore/android-app/captures/
+
+# CloudedStore storage / data
+CloudedStore/
+*.log
