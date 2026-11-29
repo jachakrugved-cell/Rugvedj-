@@ -1,0 +1,21 @@
+# Render deployment spec — deploys CloudedStore from this GitHub repo.
+# Just connect the repo on render.com; it reads this file automatically.
+services:
+  - type: web
+    name: cloudedstore
+    plan: free
+    runtime: python
+    autoBuild: false
+    buildCommand: pip install -r cloudedstore/server/requirements.txt
+    startCommand: python cloudedstore/server/app.py
+    envVars:
+      - key: CLOUDESTORE_HOME
+        value: /data/CloudedStore
+      - key: CLOUDESTORE_HOST
+        value: 0.0.0.0
+      - key: CLOUDESTORE_PORT
+        value: "8000"
+    disk:
+      name: cloudedstore-data
+      mountPath: /data
+      size: 512MB

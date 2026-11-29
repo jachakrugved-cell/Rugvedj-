@@ -134,6 +134,33 @@ upload). Public `/s/{token}` routes are always open.
 - The Android app uses a `FileProvider` only to hand picked files to the WebView;
   cleartext HTTP is allowed only so it can talk to local/embedded servers.
 
+## ☁️ Deploy to the cloud (real public link)
+
+GitHub hosts the **code**, not a running server. To get a live `https://project.com`
+dashboard, deploy this repo to a free cloud host that runs the Python server.
+
+**Render (easiest, one-click from GitHub):**
+
+1. Sign up at [render.com](https://render.com) (free).
+2. Create a new **Web Service** and connect your public GitHub repo
+   (`jachakrugved-cell/Rugvedj-`).
+3. Render reads `cloudedstore/render.yaml` automatically — click **Deploy**.
+4. When it's up, you get a real link like:
+   ```
+   https://cloudedstore-xxxxx.onrender.com
+   ```
+   Open it and you have the full dashboard — uploads, share links, everything.
+
+> The repo also includes a `Dockerfile`, so you can deploy to **Fly.io**,
+> **Railway**, **Google Cloud Run**, or any VPS with one command:
+> ```bash
+> docker build -t cloudedstore ./cloudedstore
+> docker run -d -p 8000:8000 -v cloudedstore-data:/data cloudedstore
+> ```
+
+> ⚠️ Free tiers have limits (e.g. Render free = 512 MB disk, sleeps when idle).
+> For a heavy/always-on cloud, use a paid plan or a VPS.
+
 ## 🏗️ Build & release your first APK
 
 1. Commit and push the project:

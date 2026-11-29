@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.git
+*.apk
+CloudedStore
+README.md
+android-app
+install.sh
+install.bat
+.github
